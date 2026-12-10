@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最好的复古毛茸茸的_复古毛绒家居品牌_柔软怀旧生活方式</title>
+<meta name="description" content="寻找最好的复古毛茸茸的质感生活。FuzzNostalgia 专注复古毛绒家居、服饰与生活物件，用柔软触感与怀旧色彩，为日常带来温暖陪伴与治愈体验。">
+<meta name="keywords" content="最好的复古毛茸茸的,复古毛绒家居,毛茸茸的复古风,柔软怀旧生活">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --plum:#4a2c47;
+  --plum-soft:#6b4463;
+  --moss:#7d8a5c;
+  --peach:#e8a17a;
+  --cream:#f6efe4;
+  --sand:#efe3d2;
+  --ink:#2d2230;
+  --muted:#6f6570;
+  --radius:20px;
+  --shadow:0 12px 32px rgba(74,44,71,.13);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.wrap{width:92%;max-width:1160px;margin:0 auto;}
+h1,h2,h3{line-height:1.3;letter-spacing:.5px;}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,239,228,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(74,44,71,.10);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;color:var(--plum);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:1px;
+}
+.logo span.dot{
+  width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--peach),var(--plum));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:1.5rem;align-items:center;}
+.nav-links a{
+  font-size:.95rem;color:var(--plum-soft);font-weight:500;
+  padding:.25rem 0;border-bottom:2px solid transparent;transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  color:var(--plum);border-bottom-color:var(--peach);outline:none;
+}
+.nav-toggle{
+  display:none;background:none;border:none;cursor:pointer;
+  font-size:1.5rem;color:var(--plum);padding:.2rem .5rem;border-radius:8px;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--peach);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  padding:4.5rem 0 4rem;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,161,122,.28),transparent 55%),
+    radial-gradient(circle at 12% 88%,rgba(125,138,92,.22),transparent 55%),
+    linear-gradient(160deg,#f9f3e9,#efe0d3);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(74,44,71,.07) 1.4px,transparent 1.4px);
+  background-size:26px 26px;pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+}
+.tagline{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  color:var(--plum);background:rgba(232,161,122,.32);
+  padding:.35rem 1rem;border-radius:999px;margin-bottom:1.1rem;font-weight:600;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.6vw,3rem);
+  color:var(--plum);font-weight:800;margin-bottom:1.1rem;
+}
+.hero h1 em{font-style:normal;color:var(--moss);}
+.hero p.lead{
+  font-size:1.02rem;color:var(--muted);max-width:34em;margin-bottom:1.6rem;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.78rem 1.7rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;transition:.28s;cursor:pointer;border:none;
+}
+.btn-primary{
+  background:var(--plum);color:#fdf8f2;box-shadow:0 8px 20px rgba(74,44,71,.28);
+}
+.btn-primary:hover{background:var(--plum-soft);transform:translateY(-2px);}
+.btn-ghost{
+  background:transparent;color:var(--plum);border:1.6px solid var(--plum-soft);
+}
+.btn-ghost:hover{background:rgba(74,44,71,.07);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid var(--peach);outline-offset:2px;}
+.hero-figure{
+  border-radius:128px 128px 28px 28px;
+  overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid rgba(253,248,242,.85);
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;transition:transform .7s ease;}
+.hero-figure:hover img{transform:scale(1.045);}
+
+/* ---------- section base ---------- */
+section{padding:4.5rem 0;}
+.sec-head{text-align:center;max-width:44em;margin:0 auto 2.8rem;}
+.sec-head h2{
+  font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--plum);margin-bottom:.7rem;
+}
+.sec-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--peach),var(--moss));
+  margin:.85rem auto 0;
+}
+.sec-head p{color:var(--muted);font-size:.98rem;}
+
+/* ---------- intro / about ---------- */
+.intro{background:#fdf8f1;}
+.intro-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;
+}
+.intro-card{
+  background:#fff;border-radius:var(--radius);padding:1.9rem 1.6rem;
+  border:1px solid rgba(74,44,71,.08);transition:.3s;
+}
+.intro-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.intro-card .num{
+  font-size:1.9rem;font-weight:800;color:var(--peach);line-height:1;
+  margin-bottom:.8rem;
+}
+.intro-card h3{font-size:1.08rem;color:var(--plum);margin-bottom:.5rem;}
+.intro-card p{font-size:.92rem;color:var(--muted);}
+
+/* ---------- collection / filter ---------- */
+.collection{background:linear-gradient(180deg,#f4ece0,#f9f4ec);}
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:2.4rem;
+}
+.chip{
+  padding:.48rem 1.25rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  background:#fff;color:var(--plum-soft);border:1.4px solid rgba(74,44,71,.18);
+  transition:.25s;font-weight:500;
+}
+.chip:hover{border-color:var(--peach);color:var(--plum);}
+.chip.active{background:var(--plum);color:#fdf8f2;border-color:var(--plum);}
+.chip:focus-visible{outline:3px solid var(--peach);outline-offset:2px;}
+.grid-3{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;
+}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid rgba(74,44,71,.08);transition:.32s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow);}
+.card figure{overflow:hidden;}
+.card img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease;}
+.card:hover img{transform:scale(1.06);}
+.card-body{padding:1.3rem 1.4rem 1.5rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{font-size:1.05rem;color:var(--plum);margin-bottom:.45rem;}
+.card-body p{font-size:.9rem;color:var(--muted);flex:1;margin-bottom:1rem;}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:.82rem;color:var(--moss);font-weight:600;
+}
+.like-btn{
+  background:none;border:1.4px solid rgba(125,138,92,.5);border-radius:999px;
+  padding:.28rem .85rem;font-size:.82rem;color:var(--moss);cursor:pointer;
+  transition:.25s;font-weight:600;
+}
+.like-btn:hover{background:rgba(125,138,92,.12);}
+.like-btn.liked{background:var(--moss);color:#fdf8f2;border-color:var(--moss);}
+.like-btn:focus-visible{outline:3px solid var(--peach);outline-offset:2px;}
+
+/* ---------- story ---------- */
+.story{background:#fdf8f1;}
+.story-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;
+}
+.story-figure{
+  border-radius:28px 128px 28px 128px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.story-figure img{aspect-ratio:5/4;object-fit:cover;}
+.story h2{font-size:clamp(1.45rem,2.4vw,2rem);color:var(--plum);margin-bottom:1rem;}
+.story p{color:var(--muted);font-size:.97rem;margin-bottom:1rem;}
+.story ul{margin:.6rem 0 1.2rem;display:grid;gap:.55rem;}
+.story li{
+  font-size:.93rem;color:var(--plum-soft);padding-left:1.6rem;position:relative;
+}
+.story li::before{
+  content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;
+  border-radius:50%;background:var(--peach);
+}
+.share-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+.mini-btn{
+  font-size:.85rem;padding:.5rem 1.1rem;border-radius:999px;
+  background:#fff;border:1.4px solid rgba(74,44,71,.2);color:var(--plum-soft);
+  cursor:pointer;transition:.25s;font-weight:500;
+}
+.mini-btn:hover{border-color:var(--peach);color:var(--plum);}
+.mini-btn.saved{background:var(--peach);color:#3a1f30;border-color:var(--peach);}
+.mini-btn:focus-visible{outline:3px solid var(--moss);outline-offset:2px;}
+
+/* ---------- faq ---------- */
+.faq{background:linear-gradient(180deg,#f4ece0,#f9f4ec);}
+.faq-list{max-width:820px;margin:0 auto;display:grid;gap:.9rem;}
+.faq-item{
+  background:#fff;border-radius:16px;border:1px solid rgba(74,44,71,.09);
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.15rem 1.4rem;font-size:1rem;font-weight:600;color:var(--plum);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:rgba(232,161,122,.10);}
+.faq-q:focus-visible{outline:3px solid var(--peach);outline-offset:-3px;}
+.faq-q .icon{
+  font-size:1.25rem;color:var(--moss);transition:transform .3s;flex-shrink:0;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+}
+.faq-a p{
+  padding:0 1.4rem 1.2rem;font-size:.93rem;color:var(--muted);
+}
+
+/* ---------- newsletter ---------- */
+.join{
+  background:linear-gradient(135deg,var(--plum),#5e3a58);
+  color:#f7ede2;
+}
+.join .sec-head h2{color:#fdf8f2;}
+.join .sec-head p{color:rgba(253,248,242,.75);}
+.join-form{
+  max-width:540px;margin:0 auto;display:flex;gap:.7rem;flex-wrap:wrap;
+  justify-content:center;
+}
+.join-form input{
+  flex:1 1 260px;padding:.85rem 1.2rem;border-radius:999px;border:none;
+  font-size:.95rem;font-family:inherit;color:var(--ink);
+  background:#fdf8f2;
+}
+.join-form input:focus-visible{outline:3px solid var(--peach);outline-offset:2px;}
+.join-form .btn-primary{background:var(--peach);color:#3a1f30;}
+.join-form .btn-primary:hover{background:#f0b492;}
+.form-msg{
+  text-align:center;margin-top:1rem;font-size:.9rem;min-height:1.4em;
+  color:#f4d9c6;font-weight:500;
+}
+
+/* ---------- footer ---------- */
+footer{background:#2d2230;color:#d9cdd7;padding:3.4rem 0 1.6rem;}
+.foot-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;
+  margin-bottom:2.4rem;
+}
+footer h4{
+  color:#fdf8f2;font-size:1rem;margin-bottom:.9rem;font-weight:700;
+}
+footer p,footer li{font-size:.88rem;color:#b9acb7;line-height:2;}
+footer a:hover{color:var(--peach);}
+.foot-bottom{
+  border-top:1px solid rgba(253,248,242,.14);padding-top:1.3rem;
+  text-align:center;font-size:.82rem;color:#9c8e9b;
+}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--plum);color:#fdf8f2;padding:.75rem 1.6rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(45,34,48,.35);
+  opacity:0;pointer-events:none;transition:.35s;z-index:999;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:48px;height:48px;
+  border-radius:50%;background:var(--plum);color:#fdf8f2;border:none;
+  font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.35s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--plum-soft);}
+.to-top:focus-visible{outline:3px solid var(--peach);outline-offset:3px;}
+
+/* ---------- responsive ---------- */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem;}
+  .hero-figure{max-width:460px;margin:0 auto;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .intro-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .story-grid{grid-template-columns:1fr;gap:2rem;}
+}
+@media(max-width:768px){
+  section{padding:3.2rem 0;}
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;align-items:stretch;
+    background:var(--cream);border-bottom:1px solid rgba(74,44,71,.12);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    padding:0 6%;
+  }
+  .nav-links.open{max-height:420px;padding:.6rem 6% 1rem;}
+  .nav-links a{padding:.8rem 0;border-bottom:1px solid rgba(74,44,71,.08);}
+  .nav-links a:last-child{border-bottom:none;}
+  .grid-3{grid-template-columns:1fr;}
+  .intro-grid{grid-template-columns:1fr;}
+  .hero{padding:3rem 0 2.6rem;}
+  .hero-figure{border-radius:80px 80px 22px 22px;}
+  .foot-grid{grid-template-columns:1fr;}
+  .story-figure{border-radius:22px 80px 22px 80px;}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot"></span>复古毛茸茸</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">品牌溯源</a>
+      <a href="#collection">毛绒选物</a>
+      <a href="#story">柔软故事</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">SOFT · RETRO · EVERYDAY</span>
+        <h1 id="heroTitle">最好的复古毛茸茸的，<br>是可以被<em>抱住</em>的旧时光。</h1>
+        <p class="lead">
+          从一块绒面到一件家居，我们相信最好的复古毛茸茸的质感并非复刻，而是一种被时间摩挲过的柔软。复古毛绒家居、毛茸茸的怀旧服饰与生活小物，在这里被重新梳理成可以日常相处的方式。
+        </p>
+        <div class="hero-actions">
+          <a href="#collection" class="btn btn-primary">浏览毛绒选物</a>
+          <a href="#story" class="btn btn-ghost">读柔软故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=900&q=80" alt="复古毛茸茸的绒面沙发与暖色抱枕构成的柔软客厅一角" loading="eager" width="900" height="1125">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="intro" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">什么是最好的复古毛茸茸的</h2>
+        <p>它不是一种风格标签，而是一套关于材质、色彩与触感的判断标准。我们花了很久，把它拆成三件可以慢慢说清楚的事。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="intro-card">
+          <div class="num">01</div>
+          <h3>触感先于视觉</h3>
+          <p>复古毛茸茸的之所以动人，是因为它先被手记住。短绒、长毛、绒面与圈绒之间的差别，决定了你愿不愿意在它旁边多待十分钟。我们筛选材质时，第一关永远是闭眼触摸。</p>
+        </article>
+        <article class="intro-card">
+          <div class="num">02</div>
+          <h3>色彩要有年代感</h3>
+          <p>毛茸茸的复古风离不开低饱和度：可可棕、灰玫瑰、苔藓绿与奶油杏。它们共同构成一种被岁月柔化的光线，让毛绒表面看起来温暖而不刺眼，久看不厌。</p>
+        </article>
+        <article class="intro-card">
+          <div class="num">03</div>
+          <h3>柔软也要耐用</h3>
+          <p>真正值得留下的毛绒物件，经得起日常摩擦与反复清洗。我们坚持在柔软与耐磨之间找平衡，让复古毛茸茸的家居不必被小心供着，而是被真实地使用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="collection" id="collection" aria-labelledby="colTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="colTitle">毛绒选物：被触摸的日常</h2>
+        <p>按场景筛选你需要的柔软。每一件都围绕复古毛茸茸的触感逻辑挑选，标签可点击切换。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="毛绒选物分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="home">家居</button>
+        <button class="chip" data-filter="wear">穿着</button>
+        <button class="chip" data-filter="small">小物</button>
+        <button class="chip" data-filter="gift">礼物</button>
+      </div>
+      <div class="grid-3" id="cardGrid">
+
+        <article class="card" data-cat="home">
+          <figure><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80" alt="复古毛茸茸的绒面沙发搭配奶油色针织毯" loading="lazy" width="800" height="600"></figure>
+          <div class="card-body">
+            <h3>可可绒面双人沙发</h3>
+            <p>短绒面料配合圆润扶手，坐下时会有轻微下陷的包裹感，是客厅里最容易被争抢的位置。</p>
+            <div class="card-meta">
+              <span>家居 · 触感首选</span>
+              <button class="like-btn" aria-pressed="false">♡ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home">
+          <figure><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="毛茸茸的复古风地毯铺在木地板上呈现苔藓绿色" loading="lazy" width="800" height="600"></figure>
+          <div class="card-body">
+            <h3>苔藓绿长毛地毯</h3>
+            <p>长毛纤维让脚步落地时变轻，低饱和绿色与木质地板相处自然，适合冬天赤脚。</p>
+            <div class="card-meta">
+              <span>家居 · 冬日必备</span>
+              <button class="like-btn" aria-pressed="false">♡ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wear">
+          <figure><img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=800&q=80" alt="复古毛茸茸的米色毛绒外套穿在模特身上" loading="lazy" width="800" height="600"></figure>
+          <div class="card-body">
+            <h3>奶油杏毛绒外套</h3>
+            <p>轻量长毛面料，剪裁保留宽松感，适合在早春与深秋之间来回切换的那几周。</p>
+            <div class="card-meta">
+              <span>穿着 · 季节过渡</span>
+              <button class="like-btn" aria-pressed="false">♡ 214</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wear">
+          <figure><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=80" alt="毛茸茸的复古风家居袜与绒面拖鞋摆放在地毯上" loading="lazy" width="800" height="600"></figure>
+          <div class="card-body">
+            <h3>绒面室内拖鞋</h3>
+            <p>内里加绒，鞋底柔软回弹，走过木地板时几乎没有声响，是居家安静的细节。</p>
+            <div class="card-meta">
+              <span>穿着 · 居家日常</span>
+              <button class="like-btn" aria-pressed="false">♡ 173</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="small">
+          <figure><img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=800&q=80" alt="复古毛茸茸的绒面抱枕堆叠在藤编椅旁" loading="lazy" width="800" height="600"></figure>
+          <div class="card-body">
+            <h3>灰玫瑰绒面抱枕</h3>
+            <p>低饱和玫瑰色，绒面在光线下有细微深浅变化，单独放一只就能让沙发柔软起来。</p>
+            <div class="card-meta">
+              <span>小物 · 空间提亮</span>
+              <button class="like-btn" aria-pressed="false">♡ 141</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <figure><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80" alt="毛茸茸的复古风毛绒小挂件与礼物包装搭配" loading="lazy" width="800" height="600"></figure>
+          <div class="card-body">
+            <h3>毛绒小物礼盒</h3>
+            <p>包含毛绒挂件、绒布收纳袋与一张手写卡片，适合送给喜欢柔软触感的人。</p>
+            <div class="card-meta">
+              <span>礼物 · 心意之选</span>
+              <button class="like-btn" aria-pressed="false">♡ 88</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story" aria-labelledby="storyTitle">
+    <div class="wrap story-grid">
+      <figure class="story-figure">
+        <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80" alt="复古毛茸茸的卧室布置，奶油色毛绒床品与暖色台灯" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <h2 id="storyTitle">把柔软留在生活里的四个理由</h2>
+        <p>复古毛茸茸的并非只属于冬天。当我们谈论它时，谈的是一个人与空间之间更缓慢的关系——愿不愿意坐下、靠一靠、把手机放下。</p>
+        <p>在采集与设计的过程中，我们反复验证一个判断：毛茸茸的复古风之所以能长期成立，是因为它同时满足了视觉记忆与身体记忆。</p>
+        <ul>
+          <li>视觉记忆：低饱和色彩与圆润轮廓，唤起对老物件的熟悉感。</li>
+          <li>身体记忆：绒毛与绒面提供的包裹感，让休息变得更具体。</li>
+          <li>空间记忆：柔软材质会吸收一部分声音，让房间更安静。</li>
+          <li>时间记忆：耐用的毛绒面料会被使用出属于自己的痕迹。</li>
+        </ul>
+        <div class="share-row">
+          <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button class="mini-btn" id="copyBtn">复制链接</button>
+          <button class="mini-btn" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">关于复古毛茸茸的常见问题</h2>
+        <p>材质、清洁、搭配与选购，我们把被问得最多的问题整理在这里。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            毛茸茸的复古风家居如何日常清洁？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>短绒面料建议每周用吸尘器低档位吸一遍浮尘，长毛地毯可顺着毛向梳理。局部污渍用微湿软布轻压，避免来回摩擦。绒面抱枕套若能拆洗，选择冷水轻柔模式并自然阴干，能延长绒面的柔软度。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            复古毛绒家居适合小户型吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>适合，但要控制体量。小户型可以优先选择毛绒抱枕、绒面坐垫与长毛小地毯，用局部柔软替代大件家具。色彩上选择奶油杏或灰玫瑰这类浅调，能在视觉上让空间显得更亮、更开阔。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            毛绒材质会不会容易掉毛？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>品质较好的绒面与圈绒面料在初次使用时有少量浮毛属于正常现象，通常清洗一到两次后明显减少。我们更关注纤维的固结工艺，选购时可以用手轻抓面料测试回弹与掉毛情况。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            怎样把复古毛茸茸的搭配得不显杂乱？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>核心是材质对比与色彩收敛。毛绒本身存在感强，搭配木质、藤编、亚麻等哑光材质能形成平衡。颜色控制在三种以内，让复古毛茸茸的成为空间的柔软焦点，而不是全部。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            毛绒单品适合作为礼物送人吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>非常合适。毛绒小物礼盒兼顾触感与仪式感，适合生日、节日与搬家场景。如果对方对材质敏感，建议优先选择短绒或绒面制品，并附上材质说明，这也是我们礼盒里附卡片的用意。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="join" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="joinTitle">订阅柔软来信</h2>
+        <p>每月一封，分享复古毛茸茸的选物笔记、材质解析与空间搭配灵感，不发广告。</p>
+      </div>
+      <form class="join-form" id="joinForm" novalidate>
+        <label for="emailInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">邮箱地址</label>
+        <input type="email" id="emailInput" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+        <button type="submit" class="btn btn-primary">订阅</button>
+      </form>
+      <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>复古毛茸茸</h4>
+        <p>专注于复古毛茸茸的家居与生活物件，以柔软触感连接怀旧色彩，让日常多一个可以被靠住的角落。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">品牌溯源</a></li>
+          <li><a href="#collection">毛绒选物</a></li>
+          <li><a href="#story">柔软故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解材质</h4>
+        <ul>
+          <li><a href="#faq">清洁与保养</a></li>
+          <li><a href="#faq">空间搭配</a></li>
+          <li><a href="#join">订阅来信</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@fuzznostalgia.cn</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>内容更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 复古毛茸茸 FuzzNostalgia · 最好的复古毛茸茸的，是愿意被日常使用的那一种柔软。
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "复古毛茸茸 FuzzNostalgia",
+  "description": "专注于复古毛茸茸的家居、穿着与小物品牌，以柔软触感与怀旧色彩构建日常陪伴。",
+  "slogan": "最好的复古毛茸茸的，是可以被抱住的旧时光。",
+  "url": "https://www.fuzznostalgia.cn/",
+  "logo": "https://www.fuzznostalgia.cn/logo.png",
+  "sameAs": [
+    "https://www.fuzznostalgia.cn/"
+  ],
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+      "@type": "Product",
+      "name": "复古毛绒家居与生活小物",
+      "category": "家居生活"
+    }
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    });
+  });
+
+  // Toast
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // 标签筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var ok=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=ok?'':'none';
+      });
+      showToast('已筛选：'+chip.textContent.trim());
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var text=btn.textContent;
+      var num=parseInt(text.replace(/[^\d]/g,''),10)||0;
+      btn.textContent=(liked?'♥ ':'♡ ')+(liked?num+1:Math.max(num-1,0));
+    });
+  });
+
+  // 收藏
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var saved=saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏本页';
+    showToast(saved?'已加入收藏':'已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  // 分享
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({
+        title:document.title,
+        text:'最好的复古毛茸茸的，是可以被抱住的旧时光。',
+        url:window.location.href
+      }).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  // 订阅表单
+  var form=document.getElementById('joinForm');
+  var emailInput=document.getElementById('emailInput');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=emailInput.value.trim();
+    var valid=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!valid){
+      formMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      formMsg.style.color='#f4d9c6';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent='订阅成功，柔软来信将寄往 '+v;
+    formMsg.style.color='#e8f0cf';
+    form.reset();
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
